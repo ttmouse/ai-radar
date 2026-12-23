@@ -48,3 +48,6 @@ User Intent → Agent-owned Task → Capability Router → {AI / Software / Huma
 
 ## 跟踪判断
 **强烈值得跟踪。** 重点观察 human concierge 是否公开上线，以及 Meta 是否把人工接管的 disclosure、permission、audit 和 context boundary 产品化。
+
+## 2026-12-23 更新：Muse Network
+官方 12-21 发布：https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/ 。个人 Agent 保留各自上下文，通过受邀连接协调共同目标；连接级共享范围、超范围确认、可查看交互和共享空间。判断：从单人委托扩展到跨个人授权的协调，支持 #14/#21/#22/#27，不新增 Pattern。未知：撤权后的数据保留、冲突解决、独立审计及实际效果。
