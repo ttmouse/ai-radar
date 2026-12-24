@@ -23,3 +23,6 @@ Agent 的风险不只来自模型和权限，还来自进入 Context 的 Skill�
 
 ## 跟踪判断
 **值得持续跟踪。**
+
+## 2026-12-24 对照证据：VirusTotal Skills Scan
+Google Cloud 2026-12-10 官方发布语义 Skill 扫描，结果可进入 Wiz Security Graph，与身份权限、暴露路径及敏感数据关联。支持 #16 Context Supply Chain 的风险上下文关联方向；不代表 AIR Security 自身新增功能。扫描不等于运行时强制执行，实际误报漏报未知。[官方来源](https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz)
